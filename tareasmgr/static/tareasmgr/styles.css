@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    background: #f4f4f4;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+}
+
+.navbar {
+    background: white;
+    padding: 16px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.task-item:hover {
+    background: #fafafa;
+}
+
+.task-actions a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #007bff;
+}
+
+.task-actions a:hover {
+    text-decoration: underline;
+}
+
+.button {
+    background: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #0056c1;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+form input[type="submit"] {
+    background: #28a745;
+    color: white;
+    cursor: pointer;
+}
+form input[type="submit"]:hover {
+    background: #1e7c34;
+}

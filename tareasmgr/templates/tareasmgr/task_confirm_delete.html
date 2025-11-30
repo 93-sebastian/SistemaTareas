@@ -1,0 +1,32 @@
+{% extends "tareasmgr/base.html" %}
+{% block content %}
+
+<div class="text-center">
+
+    <h2 class="fw-bold text-danger mb-4">
+        ⚠️ Confirmar eliminación
+    </h2>
+
+    <div class="alert alert-warning shadow-sm p-4">
+        <h4 class="mb-2">¿Estás seguro?</h4>
+        <p class="mb-0">
+            Estás a punto de eliminar la tarea:
+        </p>
+        <p class="fw-bold text-dark mt-2">"{{ tarea.titulo }}"</p>
+        <p class="text-muted">Esta acción no se puede deshacer.</p>
+    </div>
+
+    <form method="post" class="mt-4">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-danger btn-lg px-4 me-2">
+            Eliminar definitivamente
+        </button>
+
+        <a href="{% url 'tareasmgr:lista_tareas' %}" class="btn btn-secondary btn-lg px-4">
+            Cancelar
+        </a>
+    </form>
+
+</div>
+
+{% endblock %}
